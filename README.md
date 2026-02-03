@@ -24,11 +24,11 @@ The crossover: 5 years of coaching people through behavior change taught me that
 
 ### Featured Work
 
-**[AAA Authority Acceleration](https://github.com/Zeek2Fit/aaa-authority-acceleration)** — 23 modular Claude Code skills that turn one brand interview into 12+ months of content. 13 stars, MIT licensed.
+**[AAA Authority Acceleration](https://github.com/zach-lloyd-dev/aaa-authority-acceleration)** — 23 modular Claude Code skills that turn one brand interview into 12+ months of content. 13 stars, MIT licensed.
 
-**[Gym Lead Chatbot](https://github.com/Zeek2Fit/gym-lead-chatbot)** — AI-powered lead qualification widget. Embeddable, customizable, built for real fitness businesses.
+**[Gym Lead Chatbot](https://github.com/zach-lloyd-dev/gym-lead-chatbot)** — AI-powered lead qualification widget. Embeddable, customizable, built for real fitness businesses.
 
-**[TubeAutomator](https://github.com/Zeek2Fit/youtube-research-automation)** — YouTube competitor research pipeline. Scrapes videos, transcribes with Whisper, generates scripts.
+**[TubeAutomator](https://github.com/zach-lloyd-dev/youtube-research-automation)** — YouTube competitor research pipeline. Scrapes videos, transcribes with Whisper, generates scripts.
 
 ### Connect
 
